@@ -1,0 +1,11 @@
+employee_id,first_name,last_name,phone,email,license_number,license_expiry,current_dc_id,status
+EMP001,Somchai,Rakdee,081-234-5678,somchai.r@siamlogistics.com,DL-12345,2027-12-31,1,available
+EMP002,Virot,Sukdee,082-345-6789,virot.s@siamlogistics.com,DL-23456,2028-06-30,1,driving
+EMP003,Preecha,Jaidee,083-456-7890,preecha.j@siamlogistics.com,DL-34567,2027-09-15,2,available
+EMP004,Narong,Klaidoo,084-567-8901,narong.k@siamlogistics.com,DL-45678,2028-03-20,2,off_duty
+EMP005,Surasak,Boonmee,085-678-9012,surasak.b@siamlogistics.com,DL-56789,2027-11-10,3,available
+EMP006,Thanawat,Chaiyaporn,086-789-0123,thanawat.c@siamlogistics.com,DL-67890,2028-08-05,3,driving
+EMP007,Kittisak,Wongdee,087-890-1234,kittisak.w@siamlogistics.com,DL-78901,2027-05-25,1,available
+EMP008,Anucha,Srisook,088-901-2345,anucha.s@siamlogistics.com,DL-89012,2028-01-15,1,available
+EMP009,Chalerm,Phromma,089-012-3456,chalerm.p@siamlogistics.com,DL-90123,2027-07-30,2,available
+EMP010,Wichai,Saenkhot,090-123-4567,wichai.s@siamlogistics.com,DL-01234,2028-04-18,3,off_duty

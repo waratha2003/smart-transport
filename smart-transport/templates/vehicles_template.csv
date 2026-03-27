@@ -1,0 +1,11 @@
+vehicle_code,plate_number,vehicle_type,brand,model,year,capacity_volume,capacity_weight,fuel_type,fuel_efficiency_km_per_l,current_dc_id,status
+VH-001,กข 1234,truck,Hino,500,2024,50.0,5000.0,diesel,8.5,1,available
+VH-002,กค 5678,truck,Isuzu,NPR,2023,45.0,4500.0,diesel,9.0,1,available
+VH-003,กง 9012,van,Toyota,Commutter,2024,15.0,1500.0,diesel,12.0,2,available
+VH-004,กจ 3456,van,Nissan,Urvan,2023,14.0,1400.0,diesel,11.5,2,in_use
+VH-005,กช 7890,truck,Mitsubishi,Fuso,2024,48.0,4800.0,diesel,8.8,3,available
+VH-006,กซ 1122,motorcycle,Honda,PCX,2024,0.5,100.0,petrol,35.0,1,available
+VH-007,กฌ 3344,motorcycle,Yamaha,NMAX,2024,0.5,100.0,petrol,33.0,1,available
+VH-008,กญ 5566,van,Hyundai,H350,2024,16.0,1600.0,diesel,11.0,3,maintenance
+VH-009,กด 7788,truck,Hino,300,2023,35.0,3500.0,diesel,9.5,1,available
+VH-010,กบ 9900,container,Volvo,FH16,2024,80.0,15000.0,diesel,5.5,2,available

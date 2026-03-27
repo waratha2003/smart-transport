@@ -1,0 +1,8 @@
+vehicle_id,driver_id,dc_id,fuel_type,quantity_liters,price_per_liter,odometer_reading,filled_at,notes
+VH-001,EMP001,1,diesel,50.0,35.50,15000.0,2026-03-27 08:00:00,Full tank before shift
+VH-002,EMP002,1,diesel,45.0,35.50,22000.0,2026-03-27 07:30:00,
+VH-003,EMP003,2,diesel,40.0,35.50,18500.0,2026-03-26 17:00:00,End of day refuel
+VH-005,EMP005,3,diesel,55.0,35.50,12000.0,2026-03-26 06:30:00,Long haul preparation
+VH-006,EMP007,1,petrol,5.0,38.00,8500.0,2026-03-27 09:00:00,Motorcycle refuel
+VH-009,EMP008,1,diesel,35.0,35.50,45000.0,2026-03-25 16:00:00,
+VH-010,EMP006,3,diesel,100.0,35.50,5500.0,2026-03-26 05:00:00,Container truck long trip

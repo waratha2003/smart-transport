@@ -1,0 +1,9 @@
+order_number,customer_id,origin_dc_id,destination_address,destination_city,destination_latitude,destination_longitude,order_type,priority,total_weight,total_volume,total_items,requested_delivery_date,special_instructions
+ORD-20260327-0001,1,1,"123 Sukhumvit Road, Watthana",Bangkok,13.7307,100.5418,standard,1,150.5,3.2,10,2026-04-01,Handle with care
+ORD-20260327-0002,2,1,"456 Rama IV Road, Bang Rak",Bangkok,13.7245,100.5260,express,2,85.0,1.8,5,2026-03-29,Deliver before noon
+ORD-20260327-0003,3,2,"789 Nimman Road, Suthep",Chiang Mai,18.7964,98.9689,standard,1,220.0,4.5,15,2026-04-05,Call before delivery
+ORD-20260327-0004,4,1,"321 Phahonyothin Road, Chatuchak",Bangkok,13.8021,100.5538,same_day,3,45.0,0.9,3,2026-03-27,Urgent delivery
+ORD-20260327-0005,5,3,"654 Thalang Road, Talat Yai",Phuket,7.8906,98.3982,standard,1,310.0,6.2,20,2026-04-10,Heavy cargo
+ORD-20260327-0006,1,2,"147 Rimping Road, Mueang",Chiang Mai,18.7883,98.9923,express,2,95.5,2.1,8,2026-03-31,
+ORD-20260327-0007,2,1,"258 Silom Road, Bang Rak",Bangkok,13.7278,100.5341,standard,1,175.0,3.8,12,2026-04-03,
+ORD-20260327-0008,3,3,"369 Rat-U-Thit Road, Patong",Phuket,7.8965,98.2965,standard,1,125.0,2.5,7,2026-04-08,Fragile items
